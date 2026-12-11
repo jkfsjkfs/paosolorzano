@@ -1,0 +1,577 @@
+/* ==========================================================================
+   Dirección de arte · Luxury Beauty Magazine
+   Sobrescribe solo la presentación visual; conserva contenido e interacciones.
+   ========================================================================== */
+
+:root {
+  --ivory: #F5F0E9;
+  --ivory-deep: #E7E1D8;
+  --champagne: #C8B69A;
+  --nude: #D8C5B8;
+  --taupe: #9E9489;
+  --metal: #C8B69A;
+  --metal-deep: #9A8260;
+  --muted: #716B64;
+  --cafe: #1A1A1A;
+  --cafe-deep: #111111;
+  --oak: #B89B72;
+}
+
+body {
+  color: var(--cafe);
+  background-color: var(--ivory);
+}
+
+::selection {
+  color: var(--cafe-deep);
+  background: var(--champagne);
+}
+
+.section {
+  isolation: isolate;
+}
+
+.section::before {
+  position: absolute;
+  top: clamp(24px, 3.4vw, 48px);
+  left: var(--gutter);
+  z-index: 1;
+  color: var(--metal-deep);
+  font-size: .58rem;
+  font-weight: 500;
+  letter-spacing: .3em;
+  line-height: 1;
+  pointer-events: none;
+}
+
+#sobre::before { content: "01   /   THE ARTIST"; }
+#servicios::before { content: "02   /   THE EXPERIENCE"; }
+#portafolio::before { content: "03   /   THE BEAUTY ISSUE"; }
+#tienda::before { content: "04   /   THE EDIT"; }
+#filosofia::before { content: "05   /   THE PHILOSOPHY"; }
+#instagram::before { content: "06   /   THE JOURNAL"; }
+#contacto::before { content: "07   /   BOOKING"; }
+
+.eyebrow {
+  color: var(--metal-deep);
+  font-size: .64rem;
+  letter-spacing: .38em;
+}
+
+.eyebrow::before {
+  width: 42px;
+  background: currentColor;
+}
+
+.title-xl {
+  font-size: clamp(3rem, 6vw, 6.2rem);
+  line-height: .96;
+  letter-spacing: -.025em;
+}
+
+.title-xl em { color: var(--metal-deep); }
+.section-head {
+  position: relative;
+  margin-bottom: clamp(52px, 7vw, 100px);
+  padding-bottom: clamp(18px, 2.4vw, 30px);
+  border-bottom: 1px solid rgba(154, 130, 96, .3);
+}
+.section-head--split { gap: 30px 64px; }
+.section-intro,
+.section-note { font-size: .94rem; }
+
+/* Selector bilingüe, con tratamiento de folio editorial. */
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid rgba(200, 182, 154, .55);
+  color: var(--ivory);
+}
+
+.language-switch button {
+  min-width: 34px;
+  padding: 5px 7px;
+  color: inherit;
+  font-size: .58rem;
+  font-weight: 500;
+  letter-spacing: .14em;
+  line-height: 1;
+  transition: color .25s var(--ease), background .25s var(--ease);
+}
+
+.language-switch button:hover,
+.language-switch button.is-active {
+  color: var(--cafe-deep);
+  background: var(--champagne);
+}
+
+.language-switch--menu { display: none; }
+
+/* Folios en las secciones: pequeños guiños a una edición impresa. */
+#sobre::after,
+#servicios::after,
+#portafolio::after,
+#tienda::after,
+#filosofia::after,
+#instagram::after,
+#contacto::after {
+  position: absolute;
+  right: var(--gutter);
+  bottom: 28px;
+  color: var(--metal-deep);
+  font-family: var(--serif);
+  font-size: .9rem;
+  font-style: italic;
+  letter-spacing: .08em;
+  pointer-events: none;
+}
+
+#sobre::after { content: "P. 01"; }
+#servicios::after { content: "P. 02"; }
+#portafolio::after { content: "P. 03"; color: var(--champagne); }
+#tienda::after { content: "P. 04"; }
+#filosofia::after { content: "P. 05"; color: var(--champagne); }
+#instagram::after { content: "P. 06"; }
+#contacto::after { content: "P. 07"; }
+
+/* La navegación nace sobre el hero oscuro y permanece editorial al desplazarse. */
+.nav {
+  color: var(--ivory);
+  padding-block: 22px;
+}
+
+.nav__name {
+  font-family: var(--sans);
+  font-size: .9rem;
+  font-weight: 500;
+  letter-spacing: .24em;
+}
+
+.nav__role {
+  color: var(--champagne);
+  font-size: .54rem;
+  letter-spacing: .43em;
+}
+
+.nav__links { gap: clamp(16px, 1.8vw, 28px); }
+.nav__links a { font-size: .62rem; letter-spacing: .2em; }
+
+.nav.is-scrolled {
+  color: var(--ivory);
+  background: rgba(17, 17, 17, .94);
+  box-shadow: 0 1px 0 rgba(200, 182, 154, .22);
+}
+
+.nav__toggle span { background: currentColor; }
+.menu { background: var(--cafe-deep); }
+
+/* Portada: alto contraste, fotografía protagonista y halo de luz de estudio. */
+.hero {
+  min-height: 100svh;
+  color: var(--ivory);
+  background:
+    radial-gradient(ellipse at 75% 48%, rgba(200, 182, 154, .12), transparent 40%),
+    var(--cafe-deep);
+  padding-top: calc(var(--nav-h) + 52px);
+}
+
+.hero::after {
+  content: "BEAUTY  /  ART  /  IDENTITY";
+  position: absolute;
+  right: var(--gutter);
+  bottom: 34px;
+  color: rgba(200, 182, 154, .65);
+  font-size: .58rem;
+  letter-spacing: .34em;
+  pointer-events: none;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  gap: clamp(48px, 5.5vw, 88px);
+}
+
+.hero__copy { max-width: 680px; }
+.hero__copy::before {
+  content: "THE BEAUTY ISSUE   /   Nº 01";
+  display: block;
+  margin-bottom: clamp(24px, 3vw, 42px);
+  color: var(--champagne);
+  font-size: .62rem;
+  font-weight: 400;
+  letter-spacing: .32em;
+}
+.hero__title {
+  font-size: clamp(4rem, 8.1vw, 8.5rem);
+  line-height: .82;
+  letter-spacing: -.045em;
+}
+
+.hero__line--indent { padding-left: .1em; }
+.hero__descriptor { color: var(--champagne); letter-spacing: .44em; }
+.hero__descriptor::before { background: var(--oak); }
+
+.hero__quote {
+  max-width: 14ch;
+  margin-top: 2rem;
+  font-size: clamp(1.7rem, 3vw, 2.8rem);
+  line-height: 1.08;
+}
+
+.hero__quote-es {
+  color: rgba(245, 240, 233, .72);
+  font-size: .85rem;
+  letter-spacing: .04em;
+}
+
+.hero__actions { gap: 12px; }
+.hero .btn { border-color: var(--champagne); }
+.hero .btn:not(.btn--primary) { color: var(--ivory); }
+.hero .btn::before { background: var(--champagne); }
+.hero .btn:hover,
+.hero .btn:focus-visible { color: var(--cafe-deep); }
+.hero .btn--primary { background: var(--champagne); color: var(--cafe-deep); }
+.hero .btn--primary::before { background: var(--ivory); }
+
+.hero__media {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.05;
+}
+
+.hero__media.frame::before {
+  top: 18px;
+  left: 18px;
+  right: -18px;
+  bottom: -18px;
+  border-color: rgba(200, 182, 154, .65);
+}
+
+.hero__media .media {
+  height: 100%;
+  background: #d7c8b3;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .32);
+}
+
+/* Contain mantiene visible todo el estudio; el pequeño desplazamiento conserva el parallax. */
+.hero__media .media--parallax img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: translate3d(0, var(--parallax-offset, 0px), 0);
+}
+
+.hero__scroll { color: rgba(245, 240, 233, .65); }
+.hero__scroll::after { background: var(--champagne); }
+
+/* Presentación de Paola: página clara, composición de reportaje y marcos champagne. */
+.about { background: var(--ivory); }
+.about__grid {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(58px, 8vw, 136px);
+}
+
+.about__media { height: clamp(500px, 62vw, 760px); }
+.about__media .media {
+  height: 100%;
+  background: #d8d1c7;
+}
+
+.about__media.frame::before {
+  border-color: var(--champagne);
+}
+
+.about__copy > p:not(.eyebrow):not(.signature) {
+  color: #5e5953;
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.pillars {
+  gap: 22px;
+  border-top-color: rgba(26, 26, 26, .18);
+}
+
+.pillars h3 { font-size: 1.8rem; }
+.pillars p { color: #716b64; }
+.signature { color: var(--metal-deep); font-size: 1.9rem; }
+.media-credit { font-size: .62rem; letter-spacing: .1em; }
+
+/* Servicios: índice editorial en vez de tarjetas repetidas. */
+.services {
+  color: var(--cafe);
+  background: #fff;
+}
+
+.services::before,
+#tienda::before,
+#instagram::before { color: var(--metal-deep); }
+
+.service {
+  grid-template-columns: 64px minmax(0, 1fr);
+  padding-block: clamp(32px, 4vw, 52px);
+  border-top-color: rgba(26, 26, 26, .18);
+}
+
+.service:last-child { border-bottom-color: rgba(26, 26, 26, .18); }
+.service__num { color: var(--metal-deep); }
+.service__title { font-size: clamp(2.2rem, 3.8vw, 3.4rem); }
+.service__desc { color: #68615a; line-height: 1.8; }
+.service__link { border-bottom-color: var(--champagne); }
+.service.is-active .service__title { color: var(--metal-deep); }
+
+/* El portafolio se presenta como un pliego oscuro de revista. */
+.portfolio {
+  color: var(--ivory);
+  background: #111;
+}
+
+.portfolio::before,
+#filosofia::before,
+#contacto::before { color: var(--champagne); }
+
+.portfolio .eyebrow,
+.philosophy .eyebrow { color: var(--champagne); }
+
+.portfolio .title-xl em,
+.philosophy .title-xl em { color: var(--champagne); }
+
+.portfolio .section-intro,
+.portfolio .gallery__disclaimer { color: rgba(245, 240, 233, .68); }
+
+.gallery__disclaimer {
+  padding: 18px 22px;
+  margin-top: -36px;
+  border-left: 1px solid var(--champagne);
+  background: rgba(245, 240, 233, .045);
+  font-size: .75rem;
+}
+
+.gallery__disclaimer a { color: var(--ivory); }
+.gallery__item { background: #2a2825; }
+.gallery__item .media { background: #2a2825; }
+.gallery__item::after { background: rgba(17, 17, 17, .08); }
+.gallery__item:hover::after,
+.gallery__item:focus-visible::after { background: rgba(17, 17, 17, .44); }
+
+.gallery__caption {
+  padding: 14px 16px;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  background: linear-gradient(90deg, rgba(17, 17, 17, .84), rgba(17, 17, 17, .1));
+}
+
+.gallery__cat { color: var(--champagne); }
+.gallery__title { font-size: 1.7rem; }
+
+/* Tienda como sección clara de selección editorial. */
+.store {
+  color: var(--cafe);
+  background: var(--ivory);
+}
+
+.store .title-xl em { color: var(--metal-deep); }
+.store__empty {
+  max-width: none;
+  padding: clamp(30px, 6vw, 72px);
+  border: 1px solid rgba(154, 130, 96, .44);
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Filosofía: pliego de alto contraste con tipografía de campaña. */
+.philosophy {
+  background:
+    radial-gradient(ellipse at 80% 45%, rgba(200, 182, 154, .1), transparent 36%),
+    #1A1A1A;
+  color: var(--ivory);
+}
+
+.philosophy__quote p {
+  max-width: 13ch;
+  font-size: clamp(3.2rem, 6.2vw, 6.2rem);
+  line-height: .98;
+}
+
+.philosophy__quote em { color: var(--champagne); }
+.philosophy__media { aspect-ratio: 4 / 5; }
+.philosophy__media .media { background: #27231f; }
+.philosophy__media.frame::before { border-color: rgba(200, 182, 154, .65); }
+.media-credit--light { color: rgba(245, 240, 233, .66); }
+
+/* Instagram como página de índice luminosa entre pliegos oscuros. */
+.instagram {
+  color: var(--cafe);
+  background: #fff;
+}
+
+.instagram__handle {
+  font-size: clamp(2rem, 4.7vw, 4.8rem);
+  letter-spacing: -.02em;
+}
+
+.instagram__handle--bridal { color: var(--metal-deep); }
+.instagram__text { color: var(--muted); }
+
+/* Contacto y booking sobre cemento greige. */
+.contact {
+  color: var(--cafe);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, .36), transparent 54%),
+    var(--ivory-deep);
+}
+
+.contact__intro > p:not(.eyebrow) { color: #5e5953; }
+.channels { border-top-color: rgba(26, 26, 26, .2); }
+.channels a { border-bottom-color: rgba(26, 26, 26, .2); }
+.channels__label { color: var(--metal-deep); }
+.channels__value { font-size: 1.7rem; }
+.field label { color: #655e55; }
+.field input,
+.field select,
+.field textarea { border-bottom-color: rgba(26, 26, 26, .35); }
+
+.footer {
+  background: #111;
+  color: var(--champagne);
+}
+
+.footer__brand {
+  font-family: var(--sans);
+  font-size: .82rem;
+  font-weight: 500;
+  letter-spacing: .3em;
+}
+
+.wa-float {
+  top: 50%;
+  border: 1px solid rgba(200, 182, 154, .62);
+  background: #111;
+  box-shadow: 0 14px 34px rgba(17, 17, 17, .3);
+  width: 184px;
+  height: 58px;
+  right: 22px;
+  bottom: auto;
+  padding-inline: 16px;
+  transform: translateY(-50%);
+  transition: transform .35s var(--ease), background-color .35s var(--ease);
+}
+
+.wa-float:hover {
+  width: 184px;
+  background: #28241f;
+  transform: translate(-4px, -50%);
+}
+
+.wa-float__label {
+  max-width: 120px;
+  margin-left: 12px;
+  opacity: 1;
+}
+
+@media (max-width: 960px) {
+  .language-switch--nav { display: none; }
+  .language-switch--menu { display: inline-flex; }
+
+  .hero {
+    padding-top: calc(var(--nav-h) + 42px);
+    padding-bottom: 82px;
+  }
+
+  .hero__media {
+    width: min(100%, 700px);
+    aspect-ratio: 1.05;
+  }
+
+  .about__media { height: min(76vw, 640px); }
+  .philosophy__media { max-width: 440px; }
+}
+
+@media (max-width: 760px) {
+  .section { padding-block: clamp(88px, 18vw, 124px); }
+  .section::before { top: 24px; font-size: .52rem; }
+
+  .nav { padding-block: 14px; }
+  .nav__name { font-size: .76rem; }
+  .nav.is-scrolled { padding-block: 10px; }
+
+  .hero { padding-top: 106px; }
+  .hero__inner { gap: 36px; }
+  .hero__copy::before { margin-bottom: 22px; font-size: .55rem; }
+  .hero__media { width: 100%; aspect-ratio: 1.05; }
+  .hero__title { font-size: clamp(3.4rem, 13vw, 5.2rem); }
+  .hero__quote { max-width: 17ch; font-size: clamp(1.8rem, 7vw, 2.5rem); }
+  .hero__actions { margin-top: 2rem; }
+  .hero::after { bottom: 22px; font-size: .5rem; }
+
+  .about__grid { gap: 56px; }
+  .about__media { height: auto; aspect-ratio: 4 / 5; }
+  .about__media .media { height: 100%; }
+  .pillars { grid-template-columns: 1fr; }
+  .service { grid-template-columns: 42px minmax(0, 1fr); }
+  .service__title { font-size: 2.35rem; }
+
+  .gallery__disclaimer { margin-top: -28px; padding: 14px 16px; }
+  .philosophy__grid { gap: 54px; }
+  .philosophy__quote p { max-width: 15ch; font-size: clamp(3rem, 12vw, 4.5rem); }
+  .philosophy__media { width: min(100%, 440px); }
+
+  .instagram__handles { flex-direction: column; align-items: center; gap: 14px; }
+  .instagram__handle { font-size: clamp(1.9rem, 8vw, 3rem); }
+  .instagram__handle--bridal { font-size: clamp(1.6rem, 6.5vw, 2.4rem); }
+
+  .contact__grid { gap: 56px; }
+  .contact__title { font-size: clamp(3rem, 11vw, 4.5rem); }
+
+  .wa-float {
+    top: 50%;
+    right: 0;
+    bottom: auto;
+    width: 48px;
+    height: 142px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px 10px;
+    border-radius: 10px 0 0 10px;
+    transform: translateY(-50%);
+  }
+
+  .wa-float:hover {
+    width: 48px;
+    transform: translateY(-50%);
+  }
+
+  .wa-float__label {
+    max-width: none;
+    margin: 0;
+    opacity: 1;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: .59rem;
+    letter-spacing: .16em;
+  }
+
+  .wa-float:hover .wa-float__label {
+    max-width: none;
+    margin: 0;
+    opacity: 1;
+  }
+}
+
+/* Rótulos editoriales también siguen el idioma elegido. */
+html[data-locale="es-CO"] .hero__copy::before { content: "EDICIÓN BEAUTY   /   Nº 01"; }
+html[data-locale="es-CO"] .hero::after { content: "BELLEZA  /  ARTE  /  IDENTIDAD"; }
+html[data-locale="es-CO"] #sobre::before { content: "01   /   LA ARTISTA"; }
+html[data-locale="es-CO"] #servicios::before { content: "02   /   LA EXPERIENCIA"; }
+html[data-locale="es-CO"] #portafolio::before { content: "03   /   EDICIÓN BEAUTY"; }
+html[data-locale="es-CO"] #tienda::before { content: "04   /   LA SELECCIÓN"; }
+html[data-locale="es-CO"] #filosofia::before { content: "05   /   LA FILOSOFÍA"; }
+html[data-locale="es-CO"] #instagram::before { content: "06   /   EL DIARIO"; }
+html[data-locale="es-CO"] #contacto::before { content: "07   /   CITAS"; }

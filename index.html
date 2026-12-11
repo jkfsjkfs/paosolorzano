@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n-title="meta.title">Paola Solórzano · Makeup Artist</title>
+  <meta name="description" content="Paola Solórzano, makeup artist. El maquillaje como forma de expresión: belleza natural, eventos especiales y editorial." data-i18n-content="meta.description">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/editorial.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#inicio" aria-label="Paola Solórzano, inicio" data-i18n-aria="brand.home">
+        <span class="nav__name">Paola Solórzano</span>
+        <span class="nav__role">Makeup Artist</span>
+      </a>
+      <nav class="nav__links" aria-label="Navegación principal" data-i18n-aria="nav.aria">
+        <a href="#sobre" data-i18n="nav.about">Sobre mí</a>
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#portafolio" data-i18n="nav.portfolio">Portafolio</a>
+        <a href="#tienda" data-i18n="nav.store">Tienda</a>
+        <a href="#filosofia" data-i18n="nav.philosophy">Filosofía</a>
+        <a href="#instagram" data-i18n="nav.instagram">Instagram</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="language-switch language-switch--nav" role="group" data-i18n-aria="language.group" aria-label="Seleccionar idioma">
+        <button type="button" data-locale="es" aria-pressed="true">ES</button>
+        <button type="button" data-locale="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="nav__toggle" type="button" aria-label="Abrir menú" data-i18n-aria="menu.open" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Menú móvil" data-i18n-aria="menu.aria">
+      <a href="#sobre" style="--d:.05s" data-i18n="nav.about">Sobre mí</a>
+      <a href="#servicios" style="--d:.1s" data-i18n="nav.services">Servicios</a>
+      <a href="#portafolio" style="--d:.15s" data-i18n="nav.portfolio">Portafolio</a>
+      <a href="#tienda" style="--d:.2s" data-i18n="nav.store">Tienda</a>
+      <a href="#filosofia" style="--d:.25s" data-i18n="nav.philosophy">Filosofía</a>
+      <a href="#instagram" style="--d:.3s" data-i18n="nav.instagram">Instagram</a>
+      <a href="#contacto" style="--d:.35s" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="menu__footer">
+      <a data-instagram target="_blank" rel="noopener" data-i18n="instagram.label">Instagram</a>
+      <a data-whatsapp target="_blank" rel="noopener" data-i18n="contact.whatsapp">WhatsApp</a>
+      <div class="language-switch language-switch--menu" role="group" data-i18n-aria="language.group" aria-label="Seleccionar idioma">
+        <button type="button" data-locale="es" aria-pressed="true">ES</button>
+        <button type="button" data-locale="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title reveal">
+            <span class="hero__line">Paola</span>
+            <span class="hero__line hero__line--indent">Solórzano</span>
+          </h1>
+          <p class="hero__descriptor reveal" style="--d:.15s">MAKEUP ARTIST</p>
+          <p class="hero__quote reveal" style="--d:.25s">"<span data-i18n="hero.quote.first">Beauty is an art.</span><br><span data-i18n="hero.quote.second">Your face is the canvas.</span>"</p>
+          <p class="hero__quote-es reveal" style="--d:.3s" data-i18n="hero.quote.alternate">La belleza es arte. Tu rostro es el lienzo.</p>
+          <div class="hero__actions reveal" style="--d:.4s">
+            <a class="btn btn--primary" href="#portafolio" data-i18n="hero.discover">DESCUBRE MI TRABAJO</a>
+            <a class="btn" href="#contacto" data-booking data-i18n="hero.booking">AGENDA TU CITA</a>
+          </div>
+        </div>
+        <figure class="frame hero__media reveal" style="--d:.2s">
+          <div class="media media--parallax" data-parallax="0.18" data-placeholder="PS">
+            <img data-image="hero" alt="Estudio de maquillaje de Paola Solórzano" data-i18n-alt="image.hero.alt">
+          </div>
+        </figure>
+      </div>
+      <a class="hero__scroll" href="#sobre" data-i18n="hero.scroll">Desliza</a>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="container about__grid">
+        <figure class="frame about__media reveal">
+          <div class="media media--parallax" data-parallax="0.08" data-placeholder="PS">
+            <img data-image="about" alt="Fotografía de referencia de una maquilladora trabajando en estudio, no es un retrato de Paola" data-i18n-alt="image.about.alt">
+          </div>
+          <figcaption class="media-credit"><span data-i18n="photo.reference">Foto de referencia · Pexels,</span> <a href="https://www.pexels.com/@cristian-rojas/" target="_blank" rel="noopener">Los Muertos Crew</a></figcaption>
+        </figure>
+        <div class="about__copy">
+          <p class="eyebrow reveal" data-i18n="about.eyebrow">Conoce a Paola</p>
+          <h2 class="title-xl reveal" style="--d:.1s"><span data-i18n="about.title.first">Más que maquillaje,</span> <em data-i18n="about.title.second">una forma de expresión.</em></h2>
+          <p class="reveal" style="--d:.15s" data-i18n="about.paragraph.one">Paola Solórzano es maquilladora profesional con una mirada que une técnica, sensibilidad estética y un profundo respeto por la identidad de cada persona.</p>
+          <p class="reveal" style="--d:.2s" data-i18n="about.paragraph.two">Para ella, el maquillaje no es una máscara sino una conversación: resaltar lo que ya está ahí, ajustar la luz y dar voz a una versión de ti que tal vez no habías visto.</p>
+          <p class="reveal" style="--d:.25s" data-i18n="about.paragraph.three">Cada rostro es un lienzo distinto. Su trabajo busca resultados naturales, pulidos y tuyos, pensados para los momentos importantes y para la mirada editorial.</p>
+          <ul class="pillars reveal" style="--d:.3s">
+            <li>
+              <span>I</span>
+              <h3 data-i18n="about.pillar.listen.title">Escucha</h3>
+              <p data-i18n="about.pillar.listen.text">Antes de tocar una sola brocha, observa tu rostro, tu día y lo que quieres transmitir.</p>
+            </li>
+            <li>
+              <span>II</span>
+              <h3 data-i18n="about.pillar.harmony.title">Armonía</h3>
+              <p data-i18n="about.pillar.harmony.text">Equilibrio de luz, color y textura para que cada detalle sume y nada distraiga.</p>
+            </li>
+            <li>
+              <span>III</span>
+              <h3 data-i18n="about.pillar.character.title">Carácter</h3>
+              <p data-i18n="about.pillar.character.text">Resaltar tu esencia sin disfrazarla: un acabado auténtico y propio.</p>
+            </li>
+          </ul>
+          <p class="signature reveal" style="--d:.35s">Paola Solórzano</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal" data-i18n="services.eyebrow">Servicios</p>
+          <h2 class="title-xl reveal" style="--d:.1s"><span data-i18n="services.title.first">Cada rostro,</span> <em data-i18n="services.title.second">una propuesta distinta.</em></h2>
+          <p class="section-note reveal" style="--d:.2s" data-i18n="services.note">Categorías sugeridas para el prototipo; consulta disponibilidad y confirma los servicios antes de reservar.</p>
+        </header>
+        <div class="services__grid">
+          <div class="services__preview-wrap">
+            <div class="media services__preview reveal" data-placeholder="">
+              <img id="servicios-preview" alt="">
+            </div>
+          </div>
+          <div class="services__list" id="servicios-lista"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="portafolio">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow reveal" data-i18n="portfolio.eyebrow">Portafolio</p>
+            <h2 class="title-xl reveal" style="--d:.1s"><span data-i18n="portfolio.title.first">El arte</span> <em data-i18n="portfolio.title.second">del maquillaje</em></h2>
+          </div>
+          <p class="section-intro reveal" style="--d:.2s" data-i18n="portfolio.intro">Una mirada visual sobre luz, textura y carácter. Selecciona una imagen para verla en detalle.</p>
+        </header>
+        <p class="gallery__disclaimer reveal"><span data-i18n="portfolio.disclaimer">Estas ocho imágenes son fotografías de referencia de Pexels; no representan trabajos reales de Paola. Se reemplazarán por su portafolio.</span> <span data-i18n="portfolio.credits">Créditos:</span> <a href="https://www.pexels.com/@lngdik23/" target="_blank" rel="noopener">Lê Đức</a>, <a href="https://www.pexels.com/@jwfotografia/" target="_blank" rel="noopener">Jonas Wilson</a>, <a href="https://www.pexels.com/@beccacorreiaph/" target="_blank" rel="noopener">Becca Correia</a>, <a href="https://www.pexels.com/@cottonbro/" target="_blank" rel="noopener">cottonbro studio</a>, <a href="https://www.pexels.com/@rebornfilmes/" target="_blank" rel="noopener">Alexander Mass</a> y <a href="https://www.pexels.com/@laarkstudio/" target="_blank" rel="noopener">Karen Laårk Boshoff</a>.</p>
+        <div class="gallery" id="galeria"></div>
+      </div>
+    </section>
+
+    <section class="section store" id="tienda">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow reveal" data-i18n="store.eyebrow">Tienda</p>
+            <h2 class="title-xl reveal" style="--d:.1s"><span data-i18n="store.title.first">Productos</span> <em data-i18n="store.title.second">seleccionados.</em></h2>
+          </div>
+          <p class="section-intro reveal" style="--d:.2s" data-i18n="store.intro">Productos y herramientas para cuidar tu piel y tu maquillaje.</p>
+        </header>
+        <div class="store__grid" id="tienda-productos"></div>
+        <div class="store__actions reveal">
+          <a class="btn btn--primary" data-store data-i18n="store.cta">CONSULTAR PRODUCTOS</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section philosophy" id="filosofia">
+      <div class="container philosophy__grid">
+        <div class="philosophy__copy">
+          <p class="eyebrow eyebrow--light reveal" data-i18n="philosophy.eyebrow">Beauty philosophy</p>
+          <blockquote class="philosophy__quote reveal" style="--d:.1s">
+            <p><span data-i18n="philosophy.quote.first">El maquillaje no transforma quién eres.</span> <em data-i18n="philosophy.quote.second">Revela todo lo que puedes expresar.</em></p>
+          </blockquote>
+        </div>
+        <figure class="frame philosophy__media reveal" style="--d:.2s">
+          <div class="media media--parallax" data-parallax="0.1" data-placeholder="—">
+            <img data-image="philosophy" alt="Composición de cosméticos de referencia sobre fondo oscuro" data-i18n-alt="image.philosophy.alt">
+          </div>
+          <figcaption class="media-credit media-credit--light"><span data-i18n="photo.reference">Foto de referencia · Pexels,</span> <a href="https://www.pexels.com/@darina-belonogova/" target="_blank" rel="noopener">Darina Belonogova</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section instagram" id="instagram">
+      <div class="container instagram__inner">
+        <p class="eyebrow reveal" data-i18n="instagram.eyebrow">Instagram</p>
+        <div class="instagram__handles reveal" style="--d:.1s">
+          <a class="instagram__handle" data-instagram target="_blank" rel="noopener"><span data-handle></span></a>
+          <a class="instagram__handle instagram__handle--bridal" data-instagram-bridal target="_blank" rel="noopener"><span data-handle-bridal></span></a>
+        </div>
+        <p class="instagram__text reveal" style="--d:.2s" data-i18n="instagram.text">Descubre más de su universo visual, la sensibilidad artística y la estética detrás de cada maquillaje en su perfil principal y su cuenta de novias.</p>
+        <a class="btn btn--primary reveal" data-instagram target="_blank" rel="noopener" style="--d:.3s">
+          <span data-i18n="instagram.follow">SEGUIR EN INSTAGRAM</span> <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container contact__grid">
+        <div class="contact__intro">
+          <p class="eyebrow reveal" data-i18n="contact.eyebrow">Contacto · Booking</p>
+          <h2 class="title-xl contact__title reveal" style="--d:.1s"><span data-i18n="contact.title.first">Creemos</span> <em data-i18n="contact.title.second">algo hermoso.</em></h2>
+          <p class="reveal" style="--d:.2s" data-i18n="contact.intro">Consulta disponibilidad, cuéntame sobre tu evento o tu idea y te responderé con la información que necesitas para elegir.</p>
+          <ul class="channels reveal" style="--d:.3s">
+            <li>
+              <a data-whatsapp target="_blank" rel="noopener">
+                <span class="channels__label" data-i18n="contact.whatsapp">WhatsApp</span>
+                <span class="channels__value" data-i18n="contact.message">Escribir mensaje</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a data-instagram target="_blank" rel="noopener">
+                <span class="channels__label" data-i18n="instagram.label">Instagram</span>
+                <span class="channels__value" data-handle></span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a data-instagram-bridal target="_blank" rel="noopener">
+                <span class="channels__label" data-i18n="instagram.bridal">Instagram · Novias</span>
+                <span class="channels__value" data-handle-bridal></span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a data-email-link>
+                <span class="channels__label" data-i18n="contact.email">Correo</span>
+                <span class="channels__value" data-email></span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="form-contacto" style="--d:.2s">
+          <div class="field">
+            <label for="nombre" data-i18n="form.name">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="correo" data-i18n="form.email">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="servicio" data-i18n="form.service">Tipo de servicio</label>
+            <select id="servicio" name="servicio" required></select>
+          </div>
+          <div class="field">
+            <label for="mensaje" data-i18n="form.message">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+          </div>
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit" data-i18n="form.submit">Enviar consulta</button>
+            <p class="form__note" role="status" hidden data-i18n="form.demo">Gracias por tu mensaje. Este formulario es de demostración; el envío se conectará en una etapa posterior.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">Paola Solórzano</p>
+      <p class="footer__legal">© <span data-year></span> · <span data-domain></span></p>
+      <a href="#inicio"><span data-i18n="footer.top">Volver arriba</span> ↑</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-whatsapp target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" data-i18n-aria="contact.message">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M9 8.8c.2-.4.5-.4.7-.4s.4 0 .5.4l.6 1.4c.1.2 0 .4-.1.6l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.5c.2-.1.4-.2.6-.1l1.4.7c.3.1.4.3.3.6-.2.9-1 1.5-1.9 1.4-2.6-.4-4.6-2.4-5-5-.1-.8.4-1.7 1.1-2.1Z" fill="currentColor"/>
+    </svg>
+    <span class="wa-float__label" data-i18n="contact.whatsapp">WhatsApp</span>
+  </a>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Vista ampliada de fotografía" data-i18n-aria="lightbox.label">
+    <figure class="lightbox__figure">
+      <div class="media lightbox__media" data-placeholder="">
+        <img alt="">
+      </div>
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+    <span class="lightbox__count"></span>
+    <button class="lightbox__btn lightbox__close" type="button" data-i18n="lightbox.close">Cerrar</button>
+    <button class="lightbox__btn lightbox__arrow lightbox__prev" type="button" aria-label="Fotografía anterior" data-i18n-aria="lightbox.previous">←</button>
+    <button class="lightbox__btn lightbox__arrow lightbox__next" type="button" aria-label="Fotografía siguiente" data-i18n-aria="lightbox.next">→</button>
+  </dialog>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
